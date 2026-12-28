@@ -1,0 +1,15 @@
+.env
+.venv/
+node_modules/
+dist/
+*.sqlite*
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+QuotaPilot-Preview.html
+
+.venv-qp/
+QuotaPilot-Developer.html
+QuotaPilot-Detour.html
+QuotaPilot-Planner.html

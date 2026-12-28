@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+.env
+*.sqlite*
+.git
+.venv
+**/__pycache__
+screenshots
+*.html
+!frontend/index.html
+
+.venv-qp
