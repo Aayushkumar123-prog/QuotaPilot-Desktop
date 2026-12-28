@@ -1,0 +1,30 @@
+name: Check QuotaPilot
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: npm --prefix frontend ci
+      - run: npm --prefix frontend run lint
+      - run: npm --prefix frontend run build
+      - run: node tests/lab.mjs
+      - run: ruff check backend desktop tests start.py connect.py desktop_app.py
+      - run: python -m pytest -q
+      - run: python -m playwright install --with-deps chromium --only-shell
+      - run: python tests/browser.py
+      - run: node frontend/preview.mjs && python tests/offline.py
+      - run: node frontend/preview.mjs --developer && python tests/developer.py
+      - run: python tests/routes.py
+      - run: node frontend/preview.mjs --planner && python tests/planner.py
+      - run: python -m tests.desktop_browser
+      - run: python -m tests.editor_bridge
