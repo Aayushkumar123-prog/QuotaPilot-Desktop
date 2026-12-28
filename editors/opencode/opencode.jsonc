@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "quotapilot": {
+        "type": "local",
+        "command": [
+          "node",
+          "./quotapilot.mjs"
+        ]
+      }
+    }
+  }
+}
