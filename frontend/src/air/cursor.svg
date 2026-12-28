@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Paper plane</title>
+  <path fill="#071924" opacity=".32" d="M2 3 30 16 19 20 20 26 15 23 11 30Z"/>
+  <g stroke="#112e3c" stroke-linejoin="round" stroke-width="1.35">
+    <path fill="#c9bda0" d="M2 2 29 14 18 17 20 24 14 21 10 28Z"/>
+    <path fill="#fff8e6" d="M2 2 29 14 18 17Z"/>
+    <path fill="#fffcf3" d="M2 2 15 20 10 28Z"/>
+    <path fill="none" stroke-width=".95" d="m18 17 2 7-5-4"/>
+  </g>
+  <path fill="#be4826" d="m19 11 6 2.8-2.8.8-4.9-3z"/>
+</svg>

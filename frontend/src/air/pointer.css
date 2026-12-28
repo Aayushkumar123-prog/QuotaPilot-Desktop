@@ -1,0 +1,56 @@
+/* Use the OS cursor layer so the tip always coincides with the click point. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  html,
+  body,
+  dialog,
+  dialog::backdrop {
+    cursor:
+      url("./cursor.svg") 2 2,
+      default;
+  }
+  :is(
+    a[href],
+    button:not(:disabled),
+    summary,
+    label:has(select),
+    select,
+    [role="button"],
+    input[type="checkbox"],
+    input[type="radio"]
+  ) {
+    cursor:
+      url("./cursor-link.svg") 2 2,
+      pointer;
+  }
+  .air-art .air-plane,
+  .deck .paper-hud {
+    cursor:
+      url("./cursor-link.svg") 2 2,
+      grab;
+  }
+  .air-art .air-plane:active,
+  .deck .paper-hud:active {
+    cursor: grabbing;
+  }
+  textarea,
+  input:not([type]),
+  input:is([type="text"], [type="number"], [type="password"], [type="search"]),
+  pre,
+  code,
+  [contenteditable="true"] {
+    cursor: text;
+  }
+  .pointer-wake {
+    position: fixed;
+    pointer-events: none;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 4px;
+    border-radius: 100%;
+    background: #fff6dc;
+    box-shadow: 0 0 0 0.8px #102c3e70;
+    opacity: 0;
+  }
+}
