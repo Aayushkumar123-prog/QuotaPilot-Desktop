@@ -1,0 +1,309 @@
+.console.alpine .view[data-page="setup"] .heading.chapter .letterhead {
+  display: block;
+  inset: 0 0 0 25%;
+  z-index: -1;
+  mask-image: linear-gradient(90deg, transparent 12%, black 86%);
+}
+.desk,
+.desk-locked {
+  padding: 36px 0 96px;
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 15px;
+}
+.desk {
+  --ds-link: #943d19;
+  --ds-accent: #1a5959;
+  display: grid;
+  grid-template-columns: 1.32fr 1fr;
+  gap: clamp(40px, 7vw, 140px);
+  align-items: start;
+}
+.night .desk {
+  --ds-link: #ffbe92;
+  --ds-accent: #9be5d4;
+}
+.desk :is(.ds-side, .ds-primary) {
+  min-width: 0;
+}
+.console.alpine .desk h3 {
+  font: 500 clamp(26px, 2.6vw, 48px) / 1.14 var(--display);
+  letter-spacing: -0.04em;
+  margin: 0;
+  color: inherit;
+}
+.console.alpine .desk p {
+  font-size: 14px;
+  color: inherit;
+  line-height: 1.6;
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+.console.alpine .desk p:empty {
+  display: none;
+}
+.desk .ds-line,
+.desk .ds-tabs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.desk .ds-badge {
+  border: 1px solid var(--ds-accent);
+  padding: 4px 12px;
+  color: var(--ds-accent);
+  font: 12px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border-radius: 18px;
+}
+.desk .ds-route {
+  margin: 28px 0 16px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 0 0 12px;
+  min-width: 0;
+}
+.desk .ds-route legend {
+  font: 13px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding-right: 12px;
+  color: var(--ds-link);
+}
+.desk :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 560;
+  min-height: 38px;
+}
+.desk .ds-line button:not(.btn),
+.desk a,
+.desk .ds-add {
+  color: var(--ds-link);
+}
+.desk .ds-route .ds-line {
+  align-items: end;
+  flex-wrap: nowrap;
+}
+.desk .ds-route label {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 550;
+  margin-top: 18px;
+  min-width: 0;
+  color: var(--ink);
+}
+.console.alpine .desk .ds-route :is(input, select) {
+  min-width: 0;
+  width: 100%;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  height: 46px;
+}
+.desk option {
+  background: #fff8e5;
+  color: #173142;
+}
+.desk .ds-find,
+.desk .ds-tabs button {
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  padding: 9px 14px;
+  min-height: 45px;
+  justify-content: center;
+}
+.desk .ds-find:hover,
+.desk a:hover,
+.desk .ds-add:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.desk button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.console.alpine .desk .ds-confirm {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: inherit;
+  font-size: 14px;
+  margin: 20px 0;
+}
+.console.alpine .desk .ds-confirm input {
+  appearance: auto;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  accent-color: #1a5959;
+  margin: 2px 0 0;
+}
+.desk .ds-tabs {
+  gap: 4px;
+  margin: 16px 0;
+}
+.desk .ds-tabs button {
+  flex: 1;
+  padding: 7px;
+  font-size: 13px;
+}
+.desk .ds-tabs button[aria-pressed="true"] {
+  background: var(--ds-accent);
+  color: var(--sheet);
+}
+.desk .ds-side section + section {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+  padding: 26px 0 0;
+}
+.desk .ds-ticket {
+  background: linear-gradient(112deg, #0d3544, #1c5055);
+  border-radius: 10px;
+  padding: clamp(20px, 2vw, 40px);
+  color: #fff6dc;
+  box-shadow: 0 12px 25px #12303e1c;
+}
+.desk .ds-ticket .ds-line {
+  font: 12px var(--mono);
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px dashed #ffedc469;
+  letter-spacing: 0.09em;
+}
+.desk .ds-ticket a {
+  color: #ffcf94;
+}
+.desk .ds-live .ds-line {
+  margin: 24px 0;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.desk .ds-live p {
+  font: 15px var(--mono);
+}
+.desk .ds-live svg {
+  vertical-align: middle;
+}
+@media (max-width: 890px) {
+  .desk {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .desk .ds-route .ds-line {
+    flex-wrap: wrap;
+  }
+  .desk .ds-route .ds-line label {
+    min-width: 180px;
+  }
+  .desk .ds-side {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+}
+@media (max-width: 450px) {
+  .console.alpine .topline .cockpit-tools:has(.desk-lock) .find-qp {
+    display: none;
+  }
+  .console.alpine .topline .cockpit-tools:has(.desk-lock) > button {
+    min-width: 33px;
+    padding-inline: 3px;
+  }
+  .console.alpine .topline:has(.desk-lock) .main-links {
+    position: static;
+    transform: none;
+    margin-left: auto;
+  }
+  .console.alpine .topline:has(.desk-lock) .cockpit-tools {
+    margin-left: 0;
+    gap: 0;
+  }
+}
+
+.desk .ds-more {
+  margin-top: 6px;
+}
+.desk .ds-info {
+  border-left: 2px solid var(--ds-accent);
+  padding-left: 14px;
+}
+.ds-slots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+.ds-slots span {
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  font: 12px var(--mono);
+  color: var(--ds-accent);
+}
+.ds-slots span[data-paused="true"] {
+  color: var(--ds-link);
+}
+.key-ledger > div {
+  padding: 18px 0;
+  border-top: 1px dashed var(--line);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1.6fr 1.3fr repeat(4, 1fr);
+  align-items: baseline;
+  font: 13px/1.5 var(--mono);
+  overflow-wrap: anywhere;
+}
+.key-ledger strong {
+  font-family: inherit;
+}
+.key-ledger [data-paused="true"] {
+  font-weight: 700;
+}
+@media (max-width: 1060px) {
+  .key-ledger > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 630px) {
+  .key-ledger > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.key-ledger [data-paused]::before {
+  content: "";
+  display: inline-block;
+  background: currentColor;
+  width: 7px;
+  height: 7px;
+  margin-right: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 9%, transparent);
+}
+.key-ledger [data-ok="true"]::before {
+  color: #087458;
+}
+.night .key-ledger [data-ok="true"]::before {
+  color: #93eec2;
+}
+.key-ledger [data-paused="true"]::before {
+  color: var(--accent);
+}
+.key-ledger > div:first-child {
+  margin-top: 20px;
+}

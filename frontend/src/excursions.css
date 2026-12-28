@@ -1,0 +1,1686 @@
+/* The tool title and its working illustration share a single horizon. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.console.alpine .view:not([data-page="console"]) {
+  --bleed: calc(-1 * var(--span));
+  --folio: #fff7de;
+}
+.console.alpine .view:not([data-page="console"]) .heading.chapter {
+  padding: clamp(18px, 2.15vw, 42px) var(--span) 14px;
+  position: relative;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  min-height: 0;
+  margin: 0 var(--bleed);
+  height: auto;
+  gap: 16px;
+  background: var(--mast);
+  border: none;
+}
+.alpine .view:not([data-page="console"]) .chapter .letterhead {
+  display: none;
+}
+.console.alpine .view .heading.chapter h1 {
+  font: 475 clamp(52px, 5vw, 102px) / 1.09 var(--display);
+  color: #fffbed;
+  letter-spacing: -0.074em;
+  margin: 5px 0 0;
+}
+.console.alpine .view .heading.chapter p {
+  color: #eef3ed;
+  max-width: none;
+  margin: 7px 0 0;
+  font-size: clamp(14px, 1vw, 20px);
+}
+.sheet-no,
+.cap-line,
+.ridge-read span,
+.station-slip small,
+.clockwheel span,
+.race-foot,
+.dispatch-estimate span,
+.cover > span,
+.compass-dial > span {
+  font: 11px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.085em;
+}
+.sheet-no {
+  color: #ffe3a9;
+}
+.console.alpine .view .heading.chapter .page-actions {
+  align-self: center;
+  flex: 0 0 auto;
+  margin: 0;
+  justify-content: end;
+  width: auto;
+}
+.console.alpine .view .heading.chapter .page-actions .btn {
+  color: #152b38;
+  background: #fff5de;
+  border: 0;
+  min-height: 46px;
+}
+.console.alpine .view .heading.chapter .page-actions .btn:hover {
+  background: #ffdcac;
+}
+.panorama-stage,
+.alpine .view .workbench {
+  position: relative;
+  isolation: isolate;
+  margin: 0 var(--bleed) 32px;
+}
+.panorama-stage {
+  color: var(--folio);
+  background: var(--mast);
+}
+.station-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  background: var(--mast);
+}
+.station-bg .aviation-field {
+  height: 115%;
+  top: -14%;
+}
+.station-bg:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    var(--mast),
+    transparent 38%,
+    transparent 62%,
+    #0b2334db 99%
+  );
+}
+.station-bg .cable-way,
+.station-bg .field-tower {
+  display: none;
+}
+.station-bg .field-birds {
+  top: 32%;
+  left: 68%;
+  width: 11%;
+}
+.cap-switch,
+.alias-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  width: max-content;
+  max-width: 100%;
+  border-radius: 30px;
+  gap: 1px;
+  margin: auto;
+  color: #fff7dc;
+  background: #102a3dba;
+  backdrop-filter: blur(8px);
+  border: 1px solid #f8edcf66;
+}
+.alpine .view :is(.cap-switch, .alias-nav) button {
+  border-radius: 30px;
+  min-height: 38px;
+  padding: 0 18px;
+  font-size: 14px;
+  color: #fff9e8;
+  background: transparent;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.alpine .view :is(.cap-switch, .alias-nav) button:hover {
+  background: #36526a;
+}
+.alpine .view :is(.cap-switch, .alias-nav) button[aria-pressed="true"] {
+  color: #142939;
+  background: #fff7e1;
+}
+.alpine .panorama-stage :is(button, input, a):focus-visible,
+.alpine .alias-nav button:focus-visible {
+  outline: 3px solid #ffdc94;
+  box-shadow: 0 0 0 4px #122d3d;
+}
+.cable-stage {
+  --tram: clamp(150px, min(17vw, 28vh), 330px);
+  padding: 14px var(--span) 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(460px, 60svh, 820px);
+}
+.cable-stage .station-bg {
+  bottom: 104px;
+}
+.cable-stage .aviation-field {
+  height: 123%;
+  top: -11%;
+}
+.cable-stage .station-bg .field-birds {
+  left: 33%;
+  top: 50%;
+}
+.cable-stage .cap-switch {
+  margin: 0 auto;
+  z-index: 1;
+}
+.incline {
+  position: relative;
+  width: auto;
+  margin: 0 var(--bleed);
+  height: clamp(70px, 8vw, 180px);
+  margin-top: -1.5vw;
+  margin-bottom: calc(var(--tram) + 21px);
+}
+.incline .wire {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  fill: none;
+  stroke: #112635;
+  stroke-width: 2.7;
+}
+.alpine .view .ski-car {
+  width: var(--tram);
+  position: absolute;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  translate: -50% -2.6%;
+  gap: 0;
+  overflow: visible;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  transition:
+    top 0.95s cubic-bezier(0.2, 0.72, 0.25, 1),
+    left 0.95s cubic-bezier(0.2, 0.72, 0.25, 1);
+}
+.ski-car svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  transform-origin: 50% 1%;
+  filter: drop-shadow(1px 16px 11px #06152262);
+  overflow: visible;
+}
+.ski-car > span {
+  font: 500 12px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fffced;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: #102d3fef;
+  border: 1px solid #ffebc166;
+  padding: 7px 11px;
+  border-radius: 3px;
+  transition: 0.35s;
+}
+.ski-car > span:before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8af6b4;
+  box-shadow: 0 0 8px #8af6b487;
+}
+.ski-car[aria-pressed="true"] > span,
+.ski-car:hover > span {
+  color: #163341;
+  background: #fff6df;
+  border-color: #fff;
+}
+.ski-car[aria-pressed="true"] > span:before,
+.ski-car:hover > span:before {
+  background: #177052;
+}
+.ski-car.unavailable > span:before,
+.ski-car.unavailable[aria-pressed="true"] > span:before {
+  background: #e2552e;
+}
+.ski-car.unavailable svg {
+  filter: saturate(0.28) drop-shadow(0 14px 10px #07172677);
+}
+.cap-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 0 22px;
+  color: #fff6dc;
+  position: relative;
+}
+.station-slip {
+  background: var(--sheet);
+  color: var(--ink);
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1.42fr 1.1fr auto;
+  align-items: center;
+  gap: 2.6vw;
+  margin: 0 var(--bleed);
+  padding: 26px var(--span);
+  min-height: 112px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+.station-slip:before,
+.profile-stage:after,
+.race-stage:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: repeating-linear-gradient(
+    115deg,
+    #b54327 0 13px,
+    #fff4d9 13px 24px,
+    #305a72 24px 37px,
+    #fff4d9 37px 48px
+  );
+}
+.station-slip:before {
+  top: 0;
+}
+.station-slip > div {
+  display: grid;
+  gap: 5px;
+}
+.station-slip > div + div {
+  border-left: 1px dashed var(--line);
+  padding-left: 2.6vw;
+}
+.station-slip small {
+  color: var(--muted);
+}
+.station-slip strong {
+  font: 520 clamp(25px, 2.5vw, 44px) / 1.1 var(--display);
+  letter-spacing: -0.05em;
+}
+.station-slip strong i {
+  font:
+    500 clamp(12px, 1vw, 18px) Inter,
+    sans-serif;
+  letter-spacing: -0.03em;
+  color: var(--muted);
+}
+.station-slip b {
+  font-size: clamp(14px, 1.2vw, 20px);
+  font-weight: 550;
+}
+.station-slip a,
+.reply-tools button,
+.profile-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  font-weight: 550;
+  font-size: 14px;
+}
+.station-slip a {
+  color: var(--orange);
+}
+.paper-meter {
+  height: 4px;
+  background: var(--line);
+  display: block;
+}
+.paper-meter i {
+  display: block;
+  background: var(--orange);
+  height: 100%;
+  transition: width 0.5s;
+}
+.console.alpine .view .limit-group {
+  gap: 0;
+  background: transparent;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.console.alpine .limit-group .forecast.limits {
+  background: transparent;
+  padding: 20px 2vw;
+  border: 0;
+  border-radius: 0;
+  border-inline-end: 1px solid var(--line);
+}
+.console.alpine .limit-group .forecast.limits:last-child {
+  border: none;
+}
+.alpine .view .limit-group .dial-wrap {
+  max-width: 175px;
+  margin-inline: auto;
+}
+.console.alpine .view .models,
+.console.alpine .view .flight-register {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 24px 0 0;
+}
+.console.alpine .view .flight-register {
+  padding-top: 0;
+  border-top: none;
+}
+.console.alpine .view .flight-register .logrow {
+  min-height: 52px;
+}
+.profile-stage {
+  padding: 8px var(--span) 7px;
+}
+.profile-stage .station-bg .aviation-field {
+  transform: scaleX(-1);
+  top: 0;
+  height: 135%;
+  filter: saturate(0.69);
+}
+.profile-stage .station-bg:after {
+  background: linear-gradient(var(--mast), #1837472b 53%, #0a1d2a 88%);
+}
+.profile-stage .cap-switch {
+  margin-right: 0;
+  position: relative;
+  z-index: 1;
+}
+.ridge-read {
+  position: absolute;
+  left: var(--span);
+  top: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.ridge-read strong {
+  font: 475 clamp(44px, 5vw, 104px) / 1 var(--display);
+  letter-spacing: -0.06em;
+}
+.alpine .profile-stage .mountain {
+  height: clamp(196px, 34svh, 510px);
+  background: none;
+  margin: 32px 0 0;
+  border-bottom: 1px solid #ffdfbc9e;
+  color: #fff3d4;
+}
+.alpine .mountain.spark > svg {
+  overflow: visible;
+  pointer-events: none;
+}
+.alpine .mountain.spark input {
+  min-height: 44px;
+  inset: 0 -6px;
+  width: calc(100% + 12px);
+  cursor: ew-resize;
+}
+.summit-dot,
+.summit-plane {
+  position: absolute;
+  translate: -50% -50%;
+  pointer-events: none;
+}
+.summit-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  background: #fffae3;
+  box-shadow: 0 0 0 1px #59230f80;
+}
+.summit-dot.failed {
+  background: #ff6428;
+}
+.summit-dot.marked {
+  width: 13px;
+  height: 13px;
+  background: #ff8339;
+  box-shadow:
+    0 0 0 3px #fffadc,
+    0 0 13px 4px #df692f;
+}
+.summit-plane {
+  width: clamp(60px, 8vw, 160px);
+  translate: -50% -125%;
+  height: auto;
+  aspect-ratio: 600 / 315;
+  z-index: 1;
+}
+.summit-plane svg {
+  filter: drop-shadow(0 10px 7px #17273566);
+}
+.profile-controls,
+.clockwheel,
+.race-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.profile-controls {
+  padding: 20px 0 24px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.alpine .profile-controls button,
+.alpine .race-foot button {
+  color: var(--folio);
+  border: none;
+  background: none;
+  padding: 0;
+}
+.clockwheel {
+  gap: 12px;
+}
+.alpine .clockwheel button,
+.alpine .race-foot button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #fff7de78;
+  border-radius: 50%;
+}
+.clockwheel svg,
+.race-foot svg {
+  width: 17px;
+}
+.alpine .profile-controls .take-route,
+.alpine .reply-tools .take-route {
+  background: var(--folio);
+  color: #10293b;
+  border: 0;
+  border-radius: 30px;
+  padding: 0 19px;
+}
+.alpine .profile-controls .take-route:hover,
+.alpine .reply-tools .take-route:hover {
+  background: #ffd28b;
+}
+.alpine .profile-controls button:disabled {
+  opacity: 0.57;
+}
+.alpine .clockwheel button:enabled:hover,
+.alpine .race-foot button:hover {
+  background: #ffffff29;
+}
+.race-stage {
+  padding: 12px var(--span) 28px;
+}
+.race-stage .station-bg .aviation-field {
+  top: 6%;
+  height: 146%;
+  transform: scaleX(-1);
+}
+.race-stage .station-bg:after {
+  background:
+    linear-gradient(var(--mast), #14334655 45%, #0f2739bc 75%, #0b2536 100%),
+    linear-gradient(
+      90deg,
+      #13324cbf,
+      transparent 26%,
+      transparent 75%,
+      #0d2b3aaf
+    );
+}
+.alpine .view .race-lane {
+  position: relative;
+  color: #fffbed;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid #fff7cc4d;
+  border-radius: 0;
+  display: grid;
+  grid-template-columns: minmax(116px, 14vw) auto minmax(75px, 7vw);
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  height: clamp(72px, 10.8svh, 156px);
+}
+.race-lane b {
+  font: 500 clamp(20px, 2.1vw, 37px) var(--display);
+  letter-spacing: -0.04em;
+}
+.race-lane strong {
+  text-align: right;
+  font: 510 clamp(25px, 2.6vw, 48px) var(--display);
+  letter-spacing: -0.04em;
+}
+.race-lane.leading b,
+.race-lane:hover b {
+  color: #ffdf9f;
+  font-style: italic;
+}
+.race-lane.leading b:before {
+  content: "";
+  display: inline-block;
+  background: #ff975f;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+.race-track {
+  display: block;
+  border-top: 1px dashed #fffbd57a;
+  position: relative;
+  margin-inline: 2.7vw;
+}
+.race-track > span {
+  display: block;
+  position: absolute;
+  top: -1px;
+  height: 2px;
+  background: #ffe6ae;
+}
+.race-track svg {
+  position: absolute;
+  width: clamp(62px, 7.5vw, 124px);
+  top: 1px;
+  right: 0;
+  translate: 50% -50%;
+  rotate: 7deg;
+  filter: drop-shadow(2px 5px 3px #19233080);
+}
+.race-lane.leading svg {
+  filter: drop-shadow(0 5px 5px #231a108c) sepia(0.5);
+}
+.race-foot {
+  margin-top: 24px;
+}
+.race-foot input {
+  flex: 1;
+  min-width: 60px;
+  min-height: 44px;
+  accent-color: #fff2ca;
+  margin: 0 15px;
+}
+
+.console.alpine .view[data-page="playground"] {
+  padding-bottom: 0;
+  background: var(--mast);
+}
+.console.alpine .view .workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 4vw;
+  padding: 24px var(--span) 70px;
+  margin-bottom: 0;
+  min-height: calc(100svh - var(--nav-h) - 128px);
+}
+.workbench .station-bg .aviation-field {
+  transform: scaleX(-1);
+  top: -4%;
+  height: 117%;
+}
+.workbench .station-bg:after {
+  background: linear-gradient(
+    var(--mast),
+    transparent 41%,
+    transparent 60%,
+    #091f2f 100%
+  );
+}
+.alpine .workbench .station-bg .field-tower {
+  display: block;
+  left: 6%;
+  height: 48%;
+  bottom: 26%;
+}
+.console.alpine .workbench form.panel,
+.console.alpine .reply-panel.arrived {
+  border: 0;
+  box-shadow:
+    1px 3px 0 #c7b99d,
+    4px 6px 0 #fff3dc,
+    8px 28px 55px #06182a50;
+  padding: clamp(22px, 2.5vw, 52px);
+  border-radius: 3px;
+}
+.console.alpine .workbench form.panel:before,
+.reply-panel.arrived:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(
+    115deg,
+    #b54327 0 16px,
+    #fff4d9 16px 28px,
+    #305a72 28px 44px,
+    #fff4d9 44px 56px
+  );
+}
+.console.alpine .workbench .panel h3 {
+  font: 520 clamp(34px, 3vw, 61px) / 1.14 var(--display);
+  letter-spacing: -0.06em;
+}
+.console.alpine .workbench .url-path {
+  margin-bottom: 19px;
+}
+.console.alpine .workbench .panel :is(select, input) {
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  background-color: transparent;
+  font-weight: 570;
+  padding-inline: 0;
+}
+.console.alpine .workbench .panel textarea {
+  border-radius: 0;
+  border: 0;
+  padding: 0;
+  line-height: 32px;
+  min-height: 130px;
+  background: repeating-linear-gradient(
+    transparent 0 31px,
+    var(--line) 31px 32px
+  );
+  font-size: 17px;
+}
+.console.alpine .workbench .panel .playfoot {
+  margin-top: 18px;
+}
+.console.alpine .workbench .playfoot .btn {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.console.alpine .workbench .reply-panel:not(.arrived) {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  align-self: center;
+  position: relative;
+}
+.airpost {
+  display: grid;
+  justify-items: center;
+  position: relative;
+  gap: 28px;
+}
+.zeppelin {
+  display: block;
+  width: 96%;
+  max-width: 930px;
+  overflow: visible;
+  rotate: -6deg;
+  filter: drop-shadow(4px 16px 15px #16293847);
+  margin-bottom: clamp(28px, 3vw, 80px);
+}
+.rotor {
+  transform-origin: 267px 251px;
+}
+.alias-nav {
+  border-color: #f9f5dd8c;
+  background: #112e43e6;
+}
+.alpine .view .alias-nav button {
+  font-size: clamp(12px, 1vw, 18px);
+  padding-inline: clamp(11px, 1.3vw, 24px);
+}
+.dispatch-estimate {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  color: #fff7db;
+  text-shadow:
+    0 1px 3px #10273b,
+    0 1px 12px #10273b;
+}
+.dispatch-estimate strong {
+  font: 495 clamp(35px, 4.3vw, 90px) / 1 var(--display);
+  letter-spacing: -0.05em;
+}
+.dispatch-estimate strong em {
+  font-size: 0.64em;
+}
+.dispatch-estimate span:last-child {
+  margin-top: 9px;
+  background: #112738db;
+  padding: 6px 10px;
+}
+.console .reply-panel.arrived .reply {
+  background: none;
+  padding: 0;
+  font-size: 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.console.alpine .workbench .reply-panel.arrived {
+  background: var(--sheet);
+  min-width: 0;
+}
+.reply-tools {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-block: 15px 25px;
+}
+.alpine .reply-tools .take-route {
+  background: #17374b;
+  color: #fff5dc;
+}
+.alpine .reply-tools .take-route:hover {
+  color: #132839;
+}
+.console .reply-panel.arrived .trace {
+  overflow-wrap: anywhere;
+}
+.reply-panel .trace > p {
+  font-size: 12px !important;
+}
+.console.alpine
+  .view:is(
+    [data-page="providers"],
+    [data-page="docs"],
+    [data-page="keys"],
+    [data-page="map"],
+    [data-page="settings"]
+  )
+  .chapter {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+}
+.console.alpine .view .panel.budgets {
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.alpine .budgets .provider-card {
+  overflow: hidden;
+}
+.beacon-art {
+  height: clamp(160px, 14vw, 310px);
+  position: relative;
+  margin: calc(-1 * var(--pad-t, 24px)) calc(-1 * var(--pad-t, 24px)) 20px;
+  isolation: isolate;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+.beacon-art:not(.online) {
+  filter: grayscale(1);
+}
+.beacon-art > svg {
+  height: 93%;
+  overflow: visible;
+}
+.beacon-art .station-bg:after,
+.cover .station-bg:after {
+  background: none;
+}
+.provider-card:nth-child(2) .station-bg .aviation-field {
+  transform: scaleX(-1);
+}
+.provider-card:nth-child(3) .station-bg .aviation-field {
+  transform: scale(1.4);
+  transform-origin: center 80%;
+}
+.online .antenna {
+  filter: drop-shadow(0 0 4px #f94);
+}
+.console.alpine .view .panel.budgets .provider-card {
+  --pad-t: clamp(16px, 1.6vw, 34px);
+  padding: var(--pad-t);
+  border-radius: 3px;
+}
+.console.alpine .panel.policy {
+  padding: 2vw 44% 2vw 0;
+  border: 0;
+  background: none;
+  position: relative;
+}
+.compass-dial {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 43%;
+  background: repeating-radial-gradient(
+    circle at center,
+    #122f41 0 47px,
+    #1f4050 47px 48px
+  );
+  border-radius: 4px;
+  color: #ffebc5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.compass-dial svg {
+  width: 82%;
+  max-width: 49vh;
+  filter: drop-shadow(0 22px 23px #041728b3);
+}
+.compass-dial > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 10px;
+  text-align: center;
+}
+.console.alpine .policy .factors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.console.alpine .policy .factors > div {
+  padding: 10px 0;
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+}
+.console.alpine .policy .factors > div b {
+  font: 500 33px var(--display);
+}
+.console.alpine .policy .weights {
+  margin-top: 20px;
+  padding-bottom: 4px;
+}
+.console.alpine .policy .segments {
+  margin: 15px 0;
+}
+.handbook .cover {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(217px, 19vw, 360px);
+  display: grid;
+  align-content: space-between;
+  padding: 18px;
+  color: #fff8e9;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.cover strong {
+  font: 500 clamp(36px, 3.5vw, 82px) / 0.97 var(--display);
+  letter-spacing: -0.064em;
+  text-shadow: 0 1px 9px #071c37a3;
+}
+.cover em {
+  display: block;
+}
+.cover .station-bg .aviation-field {
+  height: 111%;
+  top: 0;
+}
+.cover .station-bg .field-tower {
+  display: block;
+  height: 50%;
+  left: 81%;
+  bottom: 14%;
+}
+@keyframes swing-cabin {
+  from {
+    rotate: -2.1deg;
+  }
+  to {
+    rotate: 2.1deg;
+  }
+}
+@keyframes drift-airship {
+  from {
+    translate: -2% 2%;
+    rotate: -4deg;
+  }
+  to {
+    translate: 3% -3%;
+    rotate: -9deg;
+  }
+}
+@keyframes turn-blade {
+  to {
+    transform: scaleY(-1);
+  }
+}
+@keyframes deliver-mail {
+  to {
+    transform: translate(92%, -44%) scale(0.43);
+    opacity: 0.05;
+  }
+}
+@keyframes paper-in {
+  from {
+    opacity: 0;
+    transform: translateY(26px) rotate(1deg);
+  }
+}
+@keyframes mast-glow {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+    filter: drop-shadow(0 0 8px #ff8b4d);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .alpine:not(.parked) .ski-car svg {
+    animation: swing-cabin 3s ease-in-out var(--lag) infinite alternate;
+  }
+  .alpine .ski-car:is(:hover, :focus-visible) svg {
+    scale: 1.045;
+    transition: scale 0.3s;
+  }
+  .zeppelin {
+    animation: drift-airship 5s ease-in-out infinite alternate;
+  }
+  .rotor {
+    animation: turn-blade 0.145s linear infinite alternate;
+  }
+  .posting .zeppelin {
+    animation: deliver-mail 0.33s ease-in both;
+  }
+  .reply-panel.arrived,
+  .alpine .workbench form.panel,
+  .station-slip > div,
+  .beacon-art > svg {
+    animation: paper-in 0.55s ease-out both;
+  }
+  .online .antenna {
+    animation: mast-glow 1.25s ease-in-out infinite alternate;
+  }
+  .race-track > span {
+    transition: width 0.16s linear;
+  }
+  .summit-plane {
+    transition:
+      top 0.15s ease-out,
+      left 0.15s ease-out;
+  }
+  .mountain:has(input:active) .summit-plane {
+    transition: none;
+  }
+  .compass-dial .policy-needle {
+    transition: transform 0.74s cubic-bezier(0.16, 0.82, 0.16, 1.16);
+  }
+}
+@media (min-width: 1700px) {
+  .cable-stage {
+    --tram: clamp(250px, 16vw, 360px);
+  }
+  .cable-stage .station-bg {
+    bottom: 129px;
+  }
+}
+@media (max-width: 1000px) {
+  .cable-stage {
+    --tram: 19vw;
+    min-height: 0;
+  }
+  .incline {
+    margin-top: 8px;
+    margin-bottom: calc(var(--tram) + 42px);
+  }
+  .station-slip {
+    grid-template-columns: 0.93fr 1fr 1.4fr 1fr;
+    gap: 15px;
+  }
+  .station-slip a {
+    grid-column: 1 / -1;
+    min-height: 32px;
+  }
+  .cable-stage .station-bg {
+    bottom: 145px;
+  }
+  .console.alpine .view .workbench {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2vw;
+  }
+  .alpine .view .alias-nav button {
+    padding-inline: 10px;
+  }
+  .console.alpine .view .workbench .between {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  .clockwheel {
+    gap: 5px;
+  }
+  .profile-controls {
+    gap: 9px;
+    font-size: 13px;
+  }
+  .alpine .profile-controls .take-route {
+    padding-inline: 14px;
+  }
+  .alpine .view .limit-group .forecast.limits .between {
+    flex-wrap: wrap;
+  }
+  .console.alpine .policy .factors {
+    gap: 8px;
+  }
+}
+@media (max-width: 760px) {
+  .console.alpine .view .heading.chapter h1 {
+    font-size: clamp(36px, 9vw, 62px);
+  }
+  .console.alpine .view:not([data-page="console"]) .heading.chapter {
+    padding-block: 21px 15px;
+    gap: 12px;
+  }
+  .console.alpine .view .heading.chapter p {
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  .console.alpine .view .heading.chapter .page-actions .btn {
+    min-height: 40px;
+    font-size: 13px;
+  }
+  .cable-stage {
+    --tram: 27vw;
+    padding-top: 3px;
+  }
+  .cap-switch {
+    gap: 0;
+    padding: 3px;
+  }
+  .alpine .view .cap-switch button {
+    padding-inline: 14px;
+    font-size: 13px;
+    min-height: 36px;
+  }
+  .incline {
+    margin-top: 26px;
+    height: 54px;
+  }
+  .ski-car > span {
+    font-size: 9px;
+    gap: 4px;
+    letter-spacing: 0;
+    padding: 5px 6px;
+  }
+  .ski-car > span:before {
+    height: 5px;
+    width: 5px;
+  }
+  .cap-line {
+    font-size: 10px;
+    letter-spacing: 0.01em;
+    padding: 11px 0 18px;
+  }
+  .cap-line span:last-child {
+    text-align: right;
+    min-width: 78px;
+  }
+  .station-slip {
+    grid-template-columns: 1fr 1.22fr;
+    padding-block: 20px 9px;
+    gap: 15px 10px;
+  }
+  .station-slip > div + div {
+    padding-left: 0;
+    border-left: none;
+  }
+  .station-slip > div:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .station-slip > div:nth-child(4) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .station-slip small,
+  .station-slip strong i {
+    font-size: 11px;
+  }
+  .cable-stage .station-bg {
+    bottom: 198px;
+  }
+  .console.alpine .view .limit-group {
+    grid-template-columns: 1fr;
+  }
+  .console.alpine .view .limit-group .forecast.limits {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+    padding: 24px 0;
+  }
+  .ridge-read strong {
+    font-size: 37px;
+  }
+  .ridge-read span {
+    font-size: 9px;
+  }
+  .ridge-read {
+    gap: 5px;
+    top: 10px;
+  }
+  .profile-stage .cap-switch button {
+    padding-inline: 11px !important;
+    font-size: 12px !important;
+  }
+  .alpine .profile-stage .mountain {
+    height: clamp(140px, 23svh, 270px);
+  }
+  .summit-plane {
+    width: 45px;
+  }
+  .summit-dot {
+    width: 4px;
+    height: 4px;
+  }
+  .profile-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 12px;
+    padding: 14px 0 22px;
+    text-align: center;
+  }
+  .clockwheel {
+    justify-content: center;
+  }
+  .clockwheel span {
+    font-size: 10px;
+  }
+  .alpine .clockwheel button {
+    width: 36px;
+    height: 36px;
+  }
+  .alpine .profile-controls button {
+    font-size: 12px;
+    min-height: 40px;
+  }
+  .alpine .profile-controls .take-route {
+    padding: 0 8px;
+  }
+  .console.alpine .view .workbench {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 0 var(--span) 40px;
+  }
+  .console.alpine .view .workbench .reply-panel:not(.arrived) {
+    grid-row: 1;
+    min-height: 0;
+  }
+  .airpost {
+    gap: 12px;
+  }
+  .zeppelin {
+    max-height: 163px;
+    width: 79%;
+    margin-bottom: 6px;
+  }
+  .dispatch-estimate {
+    gap: 6px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: baseline;
+  }
+  .dispatch-estimate span {
+    font-size: 9px;
+    letter-spacing: 0.03em;
+  }
+  .dispatch-estimate strong {
+    font:
+      500 17px Inter,
+      sans-serif;
+    letter-spacing: -0.04em;
+  }
+  .dispatch-estimate strong em {
+    font: inherit;
+  }
+  .dispatch-estimate span:last-child {
+    margin: 0;
+    font-size: 10px;
+  }
+  .workbench > .station-bg {
+    height: min(480px, 90svh);
+  }
+  .alpine .view .alias-nav button {
+    padding: 0 clamp(9px, 2.55vw, 16px);
+  }
+  .console.alpine .view .race-lane {
+    grid-template-columns: 91px auto 37px;
+    gap: 4px;
+  }
+  .race-lane strong {
+    font-size: 18px;
+  }
+  .race-lane b {
+    font-size: 16px;
+  }
+  .race-track {
+    margin-inline: 14px;
+  }
+  .race-track svg {
+    width: 38px;
+  }
+  .race-foot {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    gap: 10px;
+  }
+  .race-foot input {
+    margin: 0 4px;
+    min-width: 0;
+    width: 100%;
+  }
+  .race-foot span:last-child {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+  .console.alpine .panel.policy {
+    padding: 0;
+  }
+  .compass-dial {
+    position: relative;
+    width: 100%;
+    padding: 24px 0;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .compass-dial svg {
+    width: 67%;
+    max-width: 290px;
+  }
+  .policy .compass-dial > span {
+    font-size: 10px;
+  }
+}
+@media (max-width: 370px) {
+  .ski-car > span {
+    font-size: 8px;
+    padding-inline: 4px;
+  }
+  .alpine .view .alias-nav button {
+    padding-inline: 8px;
+    font-size: 11px;
+  }
+  .ridge-read strong {
+    font-size: 29px;
+  }
+  .alpine .view .cap-switch button {
+    padding-inline: 11px;
+  }
+  .station-slip strong {
+    font-size: 23px;
+  }
+}
+
+/* Index and field notes */
+.console.alpine
+  .view:not([data-page="console"]):is(
+    [data-page="providers"],
+    [data-page="docs"],
+    [data-page="keys"],
+    [data-page="map"],
+    [data-page="settings"]
+  )
+  .heading.chapter {
+  margin-bottom: clamp(23px, 2.7vw, 47px);
+  padding-bottom: clamp(26px, 3vw, 54px);
+}
+.console.alpine
+  .view:is(
+    [data-page="providers"],
+    [data-page="docs"],
+    [data-page="keys"],
+    [data-page="settings"]
+  )
+  .heading.chapter
+  .letterhead {
+  display: block;
+  inset: 0 0 0 23%;
+  z-index: -1;
+  mask-image: linear-gradient(90deg, transparent 15%, #000 88%);
+}
+.console.alpine .view .heading.chapter .letterhead .letter-plane {
+  width: min(14%, 158px);
+  top: 39%;
+}
+.console.alpine .view .heading.chapter .letterhead .ink-route {
+  top: 18%;
+  height: 89%;
+}
+.console.alpine .policy .compass-dial > span {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: none;
+  line-height: 1.5;
+  gap: 10px;
+}
+.console.alpine .policy .compass-dial > span svg {
+  width: 16px;
+  height: 16px;
+}
+.console.alpine .view .policy-copy h3 {
+  font: 500 clamp(29px, 3vw, 54px) var(--display);
+  letter-spacing: -0.059em;
+}
+.console.alpine .policy .weights h3 {
+  font: 500 clamp(24px, 2.3vw, 48px) var(--display);
+  letter-spacing: -0.04em;
+}
+.console.alpine .view .budget-grid .provider-card h3 {
+  font: 500 clamp(28px, 2.3vw, 48px) var(--display);
+  letter-spacing: -0.05em;
+}
+.race-scale {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 11px var(--mono);
+  color: #ffe9be;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  padding-block: 14px 0;
+}
+.console.alpine .view .race-lane {
+  background: none;
+}
+.race-stage .station-bg .aviation-field {
+  top: -3%;
+  height: 129%;
+}
+.race-stage .station-bg:after {
+  background:
+    linear-gradient(var(--mast), #14334638 48%, #1028359c 73%, #0b2536 97%),
+    linear-gradient(
+      90deg,
+      #13324ce6,
+      transparent 30%,
+      transparent 72%,
+      #0d2b3ac9
+    );
+}
+.mountain.spark {
+  margin-inline: clamp(7px, 0.4vw, 12px) !important;
+}
+.console.alpine .view .mountain.spark > input {
+  min-width: 0;
+  max-width: calc(100% + 12px);
+}
+.alpine .view :is(.log, .atlas) .take-route {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--sheet);
+  padding-inline: 20px;
+  border-radius: 30px;
+  margin: 15px 0;
+  min-height: 43px;
+}
+.alpine .view .profile-controls dialog button {
+  color: var(--ink);
+}
+.alpine .view .profile-controls dialog.scenic button {
+  color: #fff6da;
+}
+.console.alpine .view .map-ticket {
+  position: absolute;
+  bottom: 5%;
+  right: 2.3%;
+  background: var(--sheet);
+  padding: 14px 18px;
+  min-width: 13%;
+  border: 1px solid var(--line);
+  box-shadow: 1px 3px 7px #10202a1a;
+  display: grid;
+  gap: 3px;
+  transform: rotate(2deg);
+  border-top: 4px solid var(--ribbon);
+}
+.map-ticket small,
+.map-ticket span {
+  color: var(--muted);
+  font: 11px var(--mono);
+}
+.map-ticket small {
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.map-ticket b {
+  font: 530 clamp(19px, 1.8vw, 40px) var(--display);
+  letter-spacing: -0.03em;
+}
+.map-ticket span + b {
+  margin-top: 7px;
+}
+.console.alpine .view .atlas.expanded .chart-space {
+  isolation: isolate;
+}
+.console.alpine .view .atlas .chart-head h3 {
+  font: 525 clamp(26px, 2.45vw, 44px) var(--display);
+  letter-spacing: -0.055em;
+}
+.console.alpine .view .atlas .chart-head {
+  padding-block: 16px;
+}
+@media (max-width: 1000px) {
+  .console.alpine .view .map-ticket {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .console.alpine .view .heading.chapter .letterhead {
+    opacity: 0.52;
+  }
+  .mountain.spark {
+    margin-inline: 12px !important;
+  }
+  .profile-stage .summit-plane {
+    width: 41px;
+  }
+  .mountain.spark .summit-dot {
+    width: 4px;
+    height: 4px;
+  }
+  .race-scale {
+    font-size: 10px;
+  }
+}
+.console.alpine dialog.mobile-menu[open] {
+  width: min(960px, 93vw);
+  height: min(860px, 92dvh);
+  max-height: none;
+  inset: 0;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  overflow: auto;
+  padding: 0;
+  gap: 0;
+  border: 0;
+  border-radius: 5px;
+  background: var(--sheet);
+  color: var(--ink);
+}
+.console.alpine .mobile-menu .between {
+  grid-column: 1;
+  background: transparent;
+  margin: 0;
+  padding: 12px 5%;
+  height: auto;
+  min-height: 58px;
+  color: var(--ink);
+}
+.console.alpine .mobile-menu .between button {
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.console.alpine .mobile-menu .brand-qp {
+  color: var(--ink);
+}
+.console.alpine .mobile-menu .destination {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / -1;
+  min-height: 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+.destination .aviation-field {
+  z-index: -1;
+}
+.destination .aviation-field:before {
+  background: linear-gradient(
+    #102e46b8,
+    transparent 42%,
+    transparent 61%,
+    #06182bcb 96%
+  );
+}
+.destination .field-tower {
+  height: 36%;
+  left: 87%;
+  bottom: 22%;
+}
+.destination .cable-way {
+  width: 55%;
+}
+.destination-print {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  padding: 15% 8% 10%;
+  text-align: center;
+  color: #fff8de;
+}
+.destination-print span {
+  font: 12px var(--mono);
+  letter-spacing: 0.12em;
+}
+.destination-print strong {
+  font: 500 clamp(37px, 5vw, 59px) / 1.04 var(--display);
+  letter-spacing: -0.07em;
+  max-width: 100%;
+  text-shadow: 1px 4px 10px #16334b66;
+  margin-top: 16px;
+  overflow-wrap: anywhere;
+}
+.alpine .mobile-menu .destination-print p {
+  color: #fff7de;
+  font-size: 17px;
+  line-height: 1.46;
+  margin: auto 0 0;
+  text-wrap: balance;
+  max-width: 340px;
+}
+.miniature {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 65%;
+}
+.miniature.mini-analytics {
+  width: 47%;
+}
+.miniature.mini-playground {
+  width: 86%;
+}
+.console.alpine .mobile-menu .flight-tabs {
+  grid-column: 1;
+  height: auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 8px 8% 18px;
+  justify-content: space-evenly;
+}
+.console.alpine .mobile-menu .flight-tabs a,
+.console.alpine .mobile-menu .exit-site {
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(15px, 1.5vw, 19px);
+  height: clamp(40px, 5.35vh, 62px);
+  margin: 0;
+  background: none;
+  letter-spacing: -0.035em;
+}
+.console.alpine .mobile-menu .flight-tabs a svg,
+.console.alpine .mobile-menu .exit-site svg {
+  color: var(--muted);
+}
+.console.alpine .mobile-menu .group-title {
+  color: var(--muted);
+  padding: 0;
+  margin: 0 0 4px;
+  height: auto;
+  line-height: 1.5;
+}
+.console.alpine .mobile-menu .flight-tabs a:is([aria-current], :hover),
+.console.alpine .mobile-menu .flight-tabs a:is([aria-current], :hover) svg {
+  color: var(--orange);
+}
+.console.alpine .mobile-menu .exit-site {
+  grid-column: 1;
+  padding: 0 8%;
+  border-top: 1px dashed var(--line);
+  font-size: 14px;
+  min-height: 48px;
+  background: var(--wash);
+}
+.console.alpine .mobile-menu :is(a, button):focus-visible {
+  outline-color: var(--ink);
+  box-shadow: none;
+}
+@media (max-width: 700px) {
+  .console.alpine dialog.mobile-menu[open] {
+    grid-template-columns: 1fr;
+    height: max-content;
+    max-height: 94dvh;
+    width: min(410px, 93vw);
+  }
+  .console.alpine .mobile-menu .destination {
+    display: none;
+  }
+  .console.alpine .mobile-menu .flight-tabs a {
+    height: 44px;
+  }
+  .console.alpine .mobile-menu .between {
+    background: var(--mast);
+    color: var(--folio);
+  }
+  .console.alpine .mobile-menu .between :is(.brand-qp, button) {
+    color: #fff8e3;
+  }
+  .console.alpine .mobile-menu .flight-tabs {
+    padding-top: 18px;
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .destination-print {
+    animation: paper-in 0.39s ease-out both;
+  }
+  .alpine:not(.parked) .mobile-menu .flight-tabs a:hover {
+    padding-left: 6px;
+  }
+}
