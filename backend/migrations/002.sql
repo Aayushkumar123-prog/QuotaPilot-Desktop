@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS day_plans(
+ mode TEXT PRIMARY KEY, data TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS day_usage(
+ mode TEXT NOT NULL, day INTEGER NOT NULL, pool TEXT NOT NULL,
+ used INTEGER NOT NULL, first_at INTEGER NOT NULL, last_at INTEGER NOT NULL,
+ PRIMARY KEY(mode, day, pool)
+);
+PRAGMA user_version=2;
